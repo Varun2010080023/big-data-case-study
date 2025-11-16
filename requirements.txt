@@ -1,0 +1,12 @@
+pandas
+numpy 
+matplotlib 
+scikit-learn 
+pillow 
+scipy 
+notebook
+ipykernel
+pathlib
+seaborn
+torch
+torchvision
